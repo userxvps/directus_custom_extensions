@@ -1,0 +1,14 @@
+Sitemap: https://raw.githubusercontent.com/userxvps/directus_custom_extensions/c992cd5e1ebef5a1d0a47b0e5d0e7d016791759d/sitemap.xml
+
+User-agent: *
+Disallow: /_toddle
+Disallow: /_toddle/
+Disallow: /.toddle
+Disallow: /.toddle/
+Disallow: /_api
+Disallow: /_api/
+Allow: /cdn-cgi/imagedelivery/*
+Disallow: /cdn-cgi/
+Allow: /.toddle/fonts/*
+Allow: /.toddle/stylesheet/*
+Allow: /.toddle/custom-code.js*
